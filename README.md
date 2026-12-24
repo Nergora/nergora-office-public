@@ -65,3 +65,8 @@ işletim sistemleri ilk açılışta uyarı gösterebilir; aşağıdaki adımlar
 - Taşınabilir: `.tar.gz` açın, `Nergora.OfisKit.Desktop` dosyasını çalıştırın
 
 > Sertifikalar ileride sağlanırsa sürümler otomatik imzalanır ve bu adımlar gerekmez.
+
+> Store dışı kurulum için `…-win-x64-Setup.exe` kullanılır. Bu dosya ücretli bir kod imzalama
+> sertifikasıyla imzalanmadığından Windows ilk açılışta SmartScreen uyarısı gösterebilir
+> ("Ek bilgi → Yine de çalıştır"). `…-win-x64.msixupload` yalnızca mağaza gönderimi içindir;
+> elle kurulum için tasarlanmamıştır.
