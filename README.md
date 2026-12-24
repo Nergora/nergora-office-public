@@ -29,3 +29,32 @@ Manifestteki `sha256` değeriyle indirdiğiniz dosyayı doğrulayabilirsiniz:
 shasum -a 256 Nergora-Ofis-Kit-*.pkg     # macOS / Linux
 certutil -hashfile Nergora-Ofis-Kit-*.exe SHA256   # Windows
 ```
+
+---
+
+## İlk açılış (kod imzasız sürüm)
+
+Nergora Ofis Kit ücretsizdir ve **ücretli kod imzalama sertifikası kullanılmaz**. Bu nedenle
+işletim sistemleri ilk açılışta uyarı gösterebilir; aşağıdaki adımlar bir kez yapılır:
+
+### macOS (Apple Silicon)
+1. `…-osx-arm64.app.zip` dosyasını indirip açın.
+2. `Nergora Ofis Kit.app` uygulamasını **Applications** klasörüne sürükleyin.
+3. Uygulamaya **sağ tık → Aç** yapın ve onaylayın (sonraki açılışlar normal çalışır).
+
+   Alternatif (Terminal, tek satır):
+   ```bash
+   xattr -dr com.apple.quarantine "/Applications/Nergora Ofis Kit.app"
+   ```
+   `…-osx-arm64.pkg` indirdiyseniz: dosyaya **sağ tık → Aç**.
+
+### Windows x64
+1. `…-win-x64-Setup.exe` dosyasını çalıştırın (yönetici izni istemez).
+2. **"Windows korumalı bölüm" / SmartScreen** uyarısı çıkarsa:
+   **Ek bilgi → Yine de çalıştır** deyin.
+
+### Linux x64
+- Debian/Ubuntu: `sudo apt install ./Nergora-Ofis-Kit-*.deb` → menüde "Nergora Ofis Kit"
+- Taşınabilir: `.tar.gz` açın, `Nergora.OfisKit.Desktop` dosyasını çalıştırın
+
+> Sertifikalar ileride sağlanırsa sürümler otomatik imzalanır ve bu adımlar gerekmez.
