@@ -11,9 +11,16 @@ Yayınlanan kurulum dosyaları [Releases](../../releases) bölümündedir:
 
 | Platform | Paketler |
 | --- | --- |
-| macOS (Apple Silicon) | `…-osx-arm64.pkg` (kurulum), `…-osx-arm64.zip` (taşınabilir) |
-| Windows x64 | `…-win-x64-Setup.exe` (kurulum), `…-win-x64.zip` (taşınabilir) |
+| macOS (Apple Silicon) | `…-osx-arm64.pkg` (kurulum), `…-osx-arm64.app.zip` (taşınabilir) |
+| Windows x64 | `…-win-x64-Setup.exe` (kurulum), `…-win-x64.zip` (taşınabilir), `…-win-x64.msixupload` (Microsoft Store) |
 | Linux x64 | `…-linux-x64.deb` (Debian/Ubuntu), `…-linux-x64.tar.gz` (taşınabilir) |
+
+## Microsoft Store (Windows)
+
+Windows sürümü **Microsoft Store** üzerinden de yayınlanır. Mağaza paketleri Microsoft
+tarafından otomatik imzalandığı için kullanıcılar SmartScreen uyarısı görmeden kurar;
+geliştirici kod imzalama sertifikası gerekmez. Mağazaya yüklenen paket
+`…-win-x64.msixupload` dosyasıdır ve dağıtımda Microsoft kendi sertifikasıyla imzalar.
 
 ## Güncelleme akışı
 
