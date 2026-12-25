@@ -5,6 +5,15 @@ Bu depo, **Nergora Ofis Kit** masaüstü uygulamasının **herkese açık sürü
 
 Uygulama ücretsizdir; lisans anahtarı gerektirmez. Tüm araçlar bilgisayarınızda çalışır.
 
+## Windows: Microsoft Store ✅
+
+**Nergora Ofis Kit artık Microsoft Store'da yayında:**
+[apps.microsoft.com/detail/9N6GDG56VNS8](https://apps.microsoft.com/detail/9N6GDG56VNS8)
+
+Mağazadan kurulum **tek tıktır**, SmartScreen uyarısı çıkmaz ve uygulama kendini otomatik
+günceller. Doğrudan Mağaza uygulamasında açmak için:
+`ms-windows-store://pdp/?productid=9N6GDG56VNS8`
+
 ## Sürüm paketleri
 
 Yayınlanan kurulum dosyaları [Releases](../../releases) bölümündedir:
