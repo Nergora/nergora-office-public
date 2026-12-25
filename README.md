@@ -14,6 +14,15 @@ Mağazadan kurulum **tek tıktır**, SmartScreen uyarısı çıkmaz ve uygulama 
 günceller. Doğrudan Mağaza uygulamasında açmak için:
 `ms-windows-store://pdp/?productid=9N6GDG56VNS8`
 
+### winget ile kurulum (Windows)
+
+Uygulama Microsoft Store'da olduğu için **winget** ile de kurulabilir (ayrıca gönderim
+gerekmez; winget uygulamayı `msstore` kaynağından görür):
+
+```powershell
+winget install --id 9N6GDG56VNS8 --source msstore
+```
+
 ## Sürüm paketleri
 
 Yayınlanan kurulum dosyaları [Releases](../../releases) bölümündedir:
