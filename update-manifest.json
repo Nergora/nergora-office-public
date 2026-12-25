@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.24",
-  "releasedAt": "2026-12-24T22:13:33Z",
-  "notes": "Nergora Ofis Kit 2026.12.24",
+  "version": "2026.12.25",
+  "releasedAt": "2026-12-25T08:57:01Z",
+  "notes": "Nergora Ofis Kit 2026.12.25",
   "mandatory": false,
   "platforms": {
-    "osx-arm64": { "url": "https://github.com/Nergora/nergora-office-public/releases/download/v2026.12.24/Nergora-Ofis-Kit-2026.12.24-osx-arm64.app.zip", "sha256": "6088a874fb0f67a701271b7be6e79e48c20378d7a1ad3e20905679c55067ab85", "installer": "https://github.com/Nergora/nergora-office-public/releases/download/v2026.12.24/Nergora-Ofis-Kit-2026.12.24-osx-arm64.pkg" },
-    "win-x64": { "url": "https://github.com/Nergora/nergora-office-public/releases/download/v2026.12.24/Nergora-Ofis-Kit-2026.12.24-win-x64-Setup.exe", "sha256": "97c4860ef436eef6745da183a0cae71eea6c5423518551a69f5858b107d21adc" },
-    "linux-x64": { "url": "https://github.com/Nergora/nergora-office-public/releases/download/v2026.12.24/Nergora-Ofis-Kit-2026.12.24-linux-x64.deb", "sha256": "2e6f937f843f8d8f886782c97a344e3bcf9ded23fecbf81589f235fa397b1b1d" }
+    "osx-arm64": { "url": "https://github.com/Nergora/nergora-office-public/releases/download/v2026.12.25/Nergora-Ofis-Kit-2026.12.25-osx-arm64.app.zip", "sha256": "2337401d4c9425aa6d78323457c99d14e481c25181f998ea847100f0d08f1b04", "installer": "https://github.com/Nergora/nergora-office-public/releases/download/v2026.12.25/Nergora-Ofis-Kit-2026.12.25-osx-arm64.pkg" },
+    "win-x64": { "url": "https://github.com/Nergora/nergora-office-public/releases/download/v2026.12.25/Nergora-Ofis-Kit-2026.12.25-win-x64-Setup.exe", "sha256": "5a0928efe548fdcfc6808b44ef09047fa12ef81b586e6b06ef7dee7726b2ca72" },
+    "linux-x64": { "url": "https://github.com/Nergora/nergora-office-public/releases/download/v2026.12.25/Nergora-Ofis-Kit-2026.12.25-linux-x64.deb", "sha256": "12198bfbff2f6b723498d3053d3155e07ddf9c42cf49c59cecc64a149c141ff8" }
   }
 }
