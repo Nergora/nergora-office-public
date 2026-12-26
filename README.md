@@ -57,21 +57,20 @@ certutil -hashfile Nergora-Ofis-Kit-*.exe SHA256   # Windows
 
 ---
 
-## İlk açılış (kod imzasız sürüm)
-
-Nergora Ofis Kit ücretsizdir ve **ücretli kod imzalama sertifikası kullanılmaz**. Bu nedenle
-işletim sistemleri ilk açılışta uyarı gösterebilir; aşağıdaki adımlar bir kez yapılır:
+## İlk açılış
 
 ### macOS (Apple Silicon)
-1. `…-osx-arm64.app.zip` dosyasını indirip açın.
-2. `Nergora Ofis Kit.app` uygulamasını **Applications** klasörüne sürükleyin.
-3. Uygulamaya **sağ tık → Aç** yapın ve onaylayın (sonraki açılışlar normal çalışır).
 
-   Alternatif (Terminal, tek satır):
-   ```bash
-   xattr -dr com.apple.quarantine "/Applications/Nergora Ofis Kit.app"
-   ```
-   `…-osx-arm64.pkg` indirdiyseniz: dosyaya **sağ tık → Aç**.
+`…-osx-arm64.pkg` (kurulum) veya `…-osx-arm64.app.zip` (taşınabilir) indirin.
+
+macOS sürümü **Apple Developer ID ile imzalı ve notarize edilmiştir** — Gatekeeper uyarısı
+çıkmaz, uygulama doğrudan açılır.
+
+**Homebrew ile kurulum:**
+```bash
+brew trust nergora/tap   # Homebrew 7, üçüncü taraf tap'ler için bir kez trust ister
+brew install --cask nergora/tap/nergora-ofis-kit
+```
 
 ### Windows x64
 1. `…-win-x64-Setup.exe` dosyasını çalıştırın (yönetici izni istemez).
@@ -82,7 +81,8 @@ işletim sistemleri ilk açılışta uyarı gösterebilir; aşağıdaki adımlar
 - Debian/Ubuntu: `sudo apt install ./Nergora-Ofis-Kit-*.deb` → menüde "Nergora Ofis Kit"
 - Taşınabilir: `.tar.gz` açın, `Nergora.OfisKit.Desktop` dosyasını çalıştırın
 
-> Sertifikalar ileride sağlanırsa sürümler otomatik imzalanır ve bu adımlar gerekmez.
+> macOS sürümü imzalı ve notarize edilmiştir. Windows sürümünde (`Setup.exe`) ücretli kod
+> imzalama sertifikası kullanılmadığı için SmartScreen uyarısı çıkabilir — yukarıdaki adım geçerlidir.
 
 > Store dışı kurulum için `…-win-x64-Setup.exe` kullanılır. Bu dosya ücretli bir kod imzalama
 > sertifikasıyla imzalanmadığından Windows ilk açılışta SmartScreen uyarısı gösterebilir
